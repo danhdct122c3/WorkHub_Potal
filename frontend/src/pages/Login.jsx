@@ -105,7 +105,7 @@ const Login = () => {
             <Camera size={32} color="white" />
           </div>
           <h1 style={{ fontSize: '2rem', fontWeight: 700, margin: 0 }}>
-            Smart<span style={{ color: 'var(--accent-primary)' }}>Campus</span>
+            WorkHub<span style={{ color: 'var(--accent-primary)' }}>Portal</span>
           </h1>
           <p style={{ color: 'var(--text-muted)', marginTop: '0.5rem' }}>Centralized AI Platform</p>
         </div>

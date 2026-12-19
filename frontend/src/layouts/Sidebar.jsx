@@ -45,7 +45,7 @@ const Sidebar = () => {
           <Camera size={24} color="white" />
         </div>
         <h1 style={{ fontSize: '1.25rem', fontWeight: 700, color: 'var(--text-primary)' }}>
-          Smart<span style={{ color: 'var(--accent-primary)' }}>Campus</span>
+          WorkHub<span style={{ color: 'var(--accent-primary)' }}>Portal</span>
         </h1>
       </div>
 

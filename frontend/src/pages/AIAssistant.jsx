@@ -4,7 +4,7 @@ import Card from '../components/Card';
 
 const AIAssistant = () => {
   const [messages, setMessages] = useState([
-    { role: 'assistant', text: 'Xin chào! Tôi là Trợ lý AI của Smart Campus. Bạn cần phân tích dữ liệu hay thống kê gì hôm nay?' }
+    { role: 'assistant', text: 'Xin chào! Tôi là Trợ lý AI của WorkHub Portal. Bạn cần phân tích dữ liệu hay thống kê gì hôm nay?' }
   ]);
   const [input, setInput] = useState('');
 

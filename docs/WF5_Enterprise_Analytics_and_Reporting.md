@@ -1,6 +1,6 @@
 # TÀI LIỆU NGHIỆP VỤ: HỆ THỐNG BÁO CÁO & PHÂN TÍCH CHUYÊN SAU (ENTERPRISE ANALYTICS & REPORTING - WF5 UPGRADE)
 
-**Dự án:** Smart Campus Platform  
+**Dự án:** WorkHub Portal Platform  
 **Phân hệ:** Workflow 5 (Analytics Pipeline & Business Reporting)  
 **Ngày cập nhật:** 2026-07-25  
 **Trạng thái:** Thiết kế nghiệp vụ chi tiết (Detailed Business Logic)

@@ -51,7 +51,7 @@ def publish_security_alert(topic_arn: str, incident: dict) -> str:
     """Publish a security alert message."""
     return publish_to_topic(
         topic_arn=topic_arn,
-        subject="[Smart Campus] Security Alert",
+        subject="[WorkHub Portal] Security Alert",
         message=incident,
     )
 
@@ -60,7 +60,7 @@ def publish_attendance_notification(topic_arn: str, payload: dict | str) -> str:
     """Publish an attendance notification to SNS."""
     return publish_to_topic(
         topic_arn=topic_arn,
-        subject="[Smart Campus] Attendance Recorded",
+        subject="[WorkHub Portal] Attendance Recorded",
         message=payload,
     )
 

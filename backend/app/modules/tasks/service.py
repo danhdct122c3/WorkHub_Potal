@@ -372,7 +372,6 @@ def get_presigned_upload_url(file_name: str, file_type: str | None = None) -> di
             Params={
                 'Bucket': settings.image_bucket,
                 'Key': key,
-                'ContentType': content_type
             },
             ExpiresIn=3600
         )

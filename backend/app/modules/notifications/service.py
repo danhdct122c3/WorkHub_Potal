@@ -37,59 +37,59 @@ from . import repository as repo
 
 _TEMPLATES: dict[NotificationEventType, dict] = {
     NotificationEventType.WFH_REQUEST_APPROVED: {
-        "subject": "[Smart Campus] Yêu cầu nghỉ/WFH của bạn đã được duyệt",
+        "subject": "[WorkHub Portal] Yêu cầu nghỉ/WFH của bạn đã được duyệt",
         "message": "Đơn xin {leave_type} từ ngày {date_from} đến {date_to} của bạn đã được phê duyệt thành công.",
     },
     NotificationEventType.WFH_REQUEST_SUBMITTED: {
-        "subject": "[Smart Campus] Thông báo",
+        "subject": "[WorkHub Portal] Thông báo",
         "message": "Đơn xin {leave_type} của {requester_name} từ ngày {date_from} đến {date_to} đã được gửi. Ghi chú: {reason}",
     },
     NotificationEventType.ATTENDANCE_RECORDED: {
-        "subject": "[Smart Campus] Điểm danh thành công",
+        "subject": "[WorkHub Portal] Điểm danh thành công",
         "message": "Bạn đã được ghi nhận điểm danh lúc {timestamp} tại phòng {room_id}. Trạng thái: {status}.",
     },
     NotificationEventType.ATTENDANCE_REJECTED: {
-        "subject": "[Smart Campus] Điểm danh bị từ chối",
+        "subject": "[WorkHub Portal] Điểm danh bị từ chối",
         "message": "Yêu cầu điểm danh của bạn bị từ chối. Lý do: {reason}.",
     },
     NotificationEventType.UNKNOWN_FACE: {
-        "subject": "[Smart Campus] Cảnh báo: Phát hiện khuôn mặt lạ",
+        "subject": "[WorkHub Portal] Cảnh báo: Phát hiện khuôn mặt lạ",
         "message": "Hệ thống phát hiện khuôn mặt không xác định tại camera {camera_id} lúc {timestamp}.",
     },
     NotificationEventType.SECURITY_ALERT: {
-        "subject": "[Smart Campus] Cảnh báo an ninh",
+        "subject": "[WorkHub Portal] Cảnh báo an ninh",
         "message": "Sự cố an ninh [{risk_level}]: {description}. Vui lòng kiểm tra ngay.",
     },
     NotificationEventType.CUSTOM: {
-        "subject": "[Smart Campus] Thông báo",
+        "subject": "[WorkHub Portal] Thông báo",
         "message": "{message}",
     },
     NotificationEventType.TASK_ASSIGNED: {
-        "subject": "[Smart Campus] Bạn có công việc mới",
+        "subject": "[WorkHub Portal] Bạn có công việc mới",
         "message": "Bạn vừa được giao công việc \"{task_title}\" bởi {reporter_name}. Hãy kiểm tra và bắt đầu thực hiện.",
     },
     NotificationEventType.TASK_STATUS_CHANGED: {
-        "subject": "[Smart Campus] Cập nhật trạng thái công việc",
+        "subject": "[WorkHub Portal] Cập nhật trạng thái công việc",
         "message": "Công việc \"{task_title}\" đã được cập nhật sang trạng thái: {new_status}.",
     },
     NotificationEventType.TASK_SUBMITTED: {
-        "subject": "[Smart Campus] Công việc đã được nộp báo cáo",
+        "subject": "[WorkHub Portal] Công việc đã được nộp báo cáo",
         "message": "{assignee_name} đã nộp báo cáo cho công việc \"{task_title}\". Vui lòng kiểm tra và duyệt.",
     },
     NotificationEventType.TASK_COMPLETED: {
-        "subject": "[Smart Campus] Công việc đã hoàn thành",
+        "subject": "[WorkHub Portal] Công việc đã hoàn thành",
         "message": "Công việc \"{task_title}\" đã được duyệt hoàn thành.",
     },
     NotificationEventType.TASK_UPCOMING_DEADLINE: {
-        "subject": "[Smart Campus] ⏳ Cảnh báo: Sắp đến hạn công việc",
+        "subject": "[WorkHub Portal] ⏳ Cảnh báo: Sắp đến hạn công việc",
         "message": "Công việc \"{task_title}\" do bạn phụ trách sắp hết hạn trong khoảng 10 phút nữa (Hạn chót: {due_date}). Vui lòng nộp báo cáo ngay.",
     },
     NotificationEventType.TASK_OVERDUE: {
-        "subject": "[Smart Campus] ⚠️ Cảnh báo: Công việc đã quá hạn",
+        "subject": "[WorkHub Portal] ⚠️ Cảnh báo: Công việc đã quá hạn",
         "message": "Công việc \"{task_title}\" do bạn phụ trách đã quá hạn thực hiện (Hạn chót: {due_date}). Vui lòng khẩn trương hoàn thành hoặc báo cáo cho {reporter_name}.",
     },
     NotificationEventType.INCIDENT_REPORTED: {
-        "subject": "[Smart Campus] Sự cố mới cần xử lý",
+        "subject": "[WorkHub Portal] Sự cố mới cần xử lý",
         "message": "{reporter_name} vừa báo cáo sự cố \"{task_title}\". Vui lòng kiểm tra và phân công xử lý.",
     },
 }
@@ -170,7 +170,7 @@ def _deliver_notification(
                 <body style="font-family: Arial, sans-serif; background: #f4f4f4; padding: 20px;">
                   <div style="max-width: 560px; margin: auto; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
                     <div style="background: linear-gradient(135deg, #3b82f6, #8b5cf6); padding: 24px; text-align: center;">
-                      <h1 style="color: white; margin: 0; font-size: 22px;">🎓 Smart Campus</h1>
+                      <h1 style="color: white; margin: 0; font-size: 22px;"> WorkHub Portal</h1>
                       <p style="color: rgba(255,255,255,0.85); margin: 4px 0 0;">Thông báo từ hệ thống</p>
                     </div>
                     <div style="padding: 32px;">
@@ -179,7 +179,7 @@ def _deliver_notification(
                         {message}
                       </div>
                       <p style="color: #9ca3af; font-size: 13px; margin-top: 24px; border-top: 1px solid #e5e7eb; padding-top: 16px;">
-                        Email này được gửi tự động từ hệ thống Smart Campus qua Amazon SES. Vui lòng không trả lời email này.
+                        Email này được gửi tự động từ hệ thống WorkHub Portal qua Amazon SES. Vui lòng không trả lời email này.
                       </p>
                     </div>
                   </div>

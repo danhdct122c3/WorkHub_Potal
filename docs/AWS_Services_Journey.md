@@ -1,6 +1,6 @@
-# Báo cáo Hành trình lên Cloud: Chi tiết các dịch vụ AWS sử dụng trong Smart Campus
+# Báo cáo Hành trình lên Cloud: Chi tiết các dịch vụ AWS sử dụng trong WorkHub Portal
 
-Tài liệu này tổng hợp toàn bộ các dịch vụ AWS đã được sử dụng (dựa trên source code thực tế của dự án) và ứng dụng cụ thể của chúng trong từng tính năng của hệ thống Smart Campus. Đây là nguồn tài liệu quý giá để bổ sung vào báo cáo **First Cloud AWS Journey**.
+Tài liệu này tổng hợp toàn bộ các dịch vụ AWS đã được sử dụng (dựa trên source code thực tế của dự án) và ứng dụng cụ thể của chúng trong từng tính năng của hệ thống WorkHub Portal. Đây là nguồn tài liệu quý giá để bổ sung vào báo cáo **First Cloud AWS Journey**.
 
 ---
 

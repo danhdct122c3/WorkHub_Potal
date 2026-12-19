@@ -1,4 +1,4 @@
-name: CI/CD Pipeline - Smart Campus Platform
+name: CI/CD Pipeline - WorkHub Portal
 
 on:
   push:

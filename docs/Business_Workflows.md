@@ -1,6 +1,6 @@
-# Báo Cáo Nghiệp Vụ - Smart Campus Platform
+# Báo Cáo Nghiệp Vụ - WorkHub Portal
 
-Tài liệu này ghi nhận lại toàn bộ các luồng nghiệp vụ kinh doanh (Business Workflows) hiện tại đang chạy trong hệ thống Smart Campus.
+Tài liệu này ghi nhận lại toàn bộ các luồng nghiệp vụ kinh doanh (Business Workflows) hiện tại đang chạy trong hệ thống WorkHub Portal.
 
 ---
 

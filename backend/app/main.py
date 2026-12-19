@@ -17,7 +17,7 @@ def create_app() -> FastAPI:
     application = FastAPI(
         title=settings.app_name,
         version=settings.app_version,
-        description="Serverless API for Smart Campus Platform"
+        description="Serverless API for WorkHub Portal"
     )
 
     # CORS phải được add TRƯỚC khi include_router
@@ -37,7 +37,7 @@ def create_app() -> FastAPI:
     @application.get("/", tags=["Root"])
     def root() -> dict[str, str]:
         return {
-            "message": "Welcome to Smart Campus API",
+            "message": "Welcome to WorkHub Portal API",
             "docs": "/docs",
         }
 

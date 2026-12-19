@@ -84,6 +84,14 @@ def create_user(payload: UserCreate) -> UserResponse:
         except Exception as e:
             print(f"[ERROR] Failed to create user in Cognito ({email}): {type(e).__name__} - {e}")
             # Vẫn tiếp tục tạo trên DynamoDB
+
+    # Tự động gửi email kích hoạt xác thực SES (để user có thể nhận email thông báo task, điểm danh)
+    try:
+        ses_client = boto3.client("ses", region_name=settings.aws_region)
+        ses_client.verify_email_identity(EmailAddress=email)
+        print(f"Successfully requested SES email verification for: {email}")
+    except Exception as e:
+        print(f"[SES VERIFY INFO] Could not request SES verification for {email}: {e}")
     
     repo.create_user(item)
     return _to_response(item)

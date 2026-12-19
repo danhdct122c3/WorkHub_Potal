@@ -46,7 +46,7 @@ def send_email(
     client = get_ses_client()
     sender_email = settings.ses_sender_email.strip()
     source_param = (
-        f"Smart Campus Notification <{sender_email}>"
+        f"WorkHub Portal Notification <{sender_email}>"
         if "<" not in sender_email
         else sender_email
     )
@@ -93,14 +93,14 @@ def send_attendance_email(
         "EVENING": "Buổi tối",
     }.get(session_type, session_type)
 
-    subject = f"[Smart Campus] Điểm danh thành công – {timestamp[:10]}"
+    subject = f"[WorkHub Portal] Điểm danh thành công – {timestamp[:10]}"
 
     body_html = f"""
     <html>
     <body style="font-family: Arial, sans-serif; background: #f4f4f4; padding: 20px;">
       <div style="max-width: 560px; margin: auto; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
         <div style="background: linear-gradient(135deg, #06b6d4, #3b82f6); padding: 24px; text-align: center;">
-          <h1 style="color: white; margin: 0; font-size: 22px;">🎓 Smart Campus</h1>
+          <h1 style="color: white; margin: 0; font-size: 22px;">WorkHub Portal</h1>
           <p style="color: rgba(255,255,255,0.85); margin: 4px 0 0;">Thông báo điểm danh</p>
         </div>
         <div style="padding: 32px;">
@@ -123,7 +123,7 @@ def send_attendance_email(
           </table>
 
           <p style="color: #9ca3af; font-size: 13px; margin-top: 24px; border-top: 1px solid #e5e7eb; padding-top: 16px;">
-            Email này được gửi tự động từ hệ thống Smart Campus. Vui lòng không trả lời email này.
+            Email này được gửi tự động từ WorkHub Portal. Vui lòng không trả lời email này.
           </p>
         </div>
       </div>
@@ -132,7 +132,7 @@ def send_attendance_email(
     """
 
     body_text = (
-        f"Smart Campus - Thông báo điểm danh\n"
+        f"WorkHub Portal - Thông báo điểm danh\n"
         f"Xin chào {user_name},\n"
         f"Thời gian: {timestamp}\n"
         f"Ca học: {session_label}\n"
@@ -181,18 +181,18 @@ def send_checkout_email(
     except Exception:
         formatted_time = checkout_time
 
-    subject = "📤 Smart Campus – Xác nhận Checkout"
+    subject = "📤 WorkHub Portal – Xác nhận Checkout"
     body_html = f"""
     <!DOCTYPE html><html><body style="font-family: 'Helvetica Neue', Arial, sans-serif; background:#f5f5f5; margin:0; padding:20px;">
     <div style="max-width:520px; margin:0 auto; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 4px 24px rgba(0,0,0,0.08);">
       <div style="background:linear-gradient(135deg,#f59e0b,#d97706); padding:32px; text-align:center;">
         <div style="font-size:48px; margin-bottom:8px;">📤</div>
         <h1 style="color:#ffffff; margin:0; font-size:22px; font-weight:700;">Xác nhận Checkout</h1>
-        <p style="color:rgba(255,255,255,0.85); margin:8px 0 0; font-size:14px;">Smart Campus Attendance System</p>
+        <p style="color:rgba(255,255,255,0.85); margin:8px 0 0; font-size:14px;">WorkHub Portal Attendance System</p>
       </div>
       <div style="padding:32px;">
         <p style="color:#374151; font-size:15px; margin:0 0 8px;">Xin chào <strong>{user_name}</strong>,</p>
-        <p style="color:#6b7280; font-size:14px; margin:0 0 24px;">Bạn đã checkout thành công khỏi hệ thống Smart Campus.</p>
+        <p style="color:#6b7280; font-size:14px; margin:0 0 24px;">Bạn đã checkout thành công khỏi hệ thống WorkHub Portal.</p>
         <table style="width:100%; border-collapse:collapse; margin-bottom:24px; border-radius:8px; overflow:hidden; border:1px solid #e5e7eb;">
           <tr>
             <td style="padding:12px 16px; color:#6b7280; font-size:14px; border-bottom:1px solid #e5e7eb;">📤 Thời gian checkout</td>
@@ -204,14 +204,14 @@ def send_checkout_email(
           </tr>
         </table>
         <p style="color:#9ca3af; font-size:13px; margin-top:24px; border-top:1px solid #e5e7eb; padding-top:16px;">
-          Email này được gửi tự động từ hệ thống Smart Campus. Vui lòng không trả lời email này.
+          Email này được gửi tự động từ hệ thống WorkHub Portal. Vui lòng không trả lời email này.
         </p>
       </div>
     </div>
     </body></html>
     """
     body_text = (
-        f"Smart Campus – Xác nhận Checkout\n"
+        f"WorkHub Portal – Xác nhận Checkout\n"
         f"Xin chào {user_name},\n"
         f"Thời gian checkout: {formatted_time}\n"
         f"Ca làm việc: {session_label}\n"

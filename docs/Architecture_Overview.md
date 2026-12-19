@@ -1,4 +1,4 @@
-# Kiến trúc Hệ thống Smart Campus Platform
+# Kiến trúc Hệ thống WorkHub Portal
 
 **Phiên bản:** 2.0  
 **Nền tảng:** 100% Serverless trên AWS  
@@ -8,7 +8,7 @@
 
 ## 1. Tổng quan Kiến trúc
 
-Smart Campus Platform được xây dựng theo mô hình **Serverless + Event-Driven** trên AWS, cho phép tự động mở rộng quy mô (auto-scale), không cần quản lý máy chủ vật lý và tối ưu chi phí vận hành.
+WorkHub Portal được xây dựng theo mô hình **Serverless + Event-Driven** trên AWS, cho phép tự động mở rộng quy mô (auto-scale), không cần quản lý máy chủ vật lý và tối ưu chi phí vận hành.
 
 ### Triết lý Thiết kế
 
@@ -64,7 +64,7 @@ graph TB
     end
 
     subgraph Events["📨 Event & Messaging"]
-        EB["Amazon EventBridge\nEvent Bus\n(Smart Campus Events)"]
+        EB["Amazon EventBridge\nEvent Bus\n(WorkHub Portal Events)"]
         SQS_A["Amazon SQS\nAnalytics Queue\n(Guaranteed Delivery)"]
         SQS_N["Amazon SQS\nNotification Queue\n(Dead Letter Queue)"]
         SNS["Amazon SNS\nMulti-channel Notification\nEmail / SMS / Push"]
@@ -317,5 +317,4 @@ Phase 3 — Enterprise Grade (Ke hoach)
 
 ---
 
-*Tai lieu duoc cap nhat lan cuoi: 2026-08-04*  
-*Tac gia: Smart Campus Development Team*
+

@@ -49,17 +49,17 @@ def _format_message(detail_type: str, detail: dict) -> str:
         except Exception:
             detail["formatted_timestamp"] = detail.get("timestamp", "")
     
-    template = TEMPLATES.get(detail_type, "Smart Campus Event: {detail_type}\n{detail}")
+    template = TEMPLATES.get(detail_type, "WorkHub Portal Event: {detail_type}\n{detail}")
     try:
         return template.format(detail_type=detail_type, detail=detail, **detail)
     except KeyError:
-        return f"Smart Campus Event: {detail_type}\n{json.dumps(detail, ensure_ascii=False)}"
+        return f"WorkHub Portal Event: {detail_type}\n{json.dumps(detail, ensure_ascii=False)}"
 
 
 def _send_to_sns(topic_arn: str, detail_type: str, detail: dict) -> str:
     """Send an urgent/broadcast notification to SNS topic."""
     message = _format_message(detail_type, detail)
-    subject = f"[Smart Campus Alert] {detail_type}"
+    subject = f"[WorkHub Portal Alert] {detail_type}"
     return publish_to_topic(topic_arn, subject=subject, message=message)
 
 

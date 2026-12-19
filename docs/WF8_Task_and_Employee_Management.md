@@ -8,7 +8,7 @@
 
 ## 1. Tổng quan nghiệp vụ
 
-Module WF8 mở rộng Smart Campus từ mô hình **"Giám sát"** sang **"Vận hành tự động"** — kết nối hai nghiệp vụ cốt lõi:
+Module WF8 mở rộng WorkHub Portal từ mô hình **"Giám sát"** sang **"Vận hành tự động"** — kết nối hai nghiệp vụ cốt lõi:
 
 | Nghiệp vụ | Mô tả | Quan hệ |
 |:---|:---|:---|
@@ -459,4 +459,4 @@ class TaskResponse(BaseModel):
 
 > **WF7 (Security) và WF6 (AI Assistant):** Tạm thời bỏ qua do phụ thuộc vào thiết bị ngoại vi và Bedrock quota. Sẽ tích hợp sau khi có hạ tầng.
 
-**Kết luận:** WF8 là module "orchestrator" kết nối toàn bộ hệ thống, biến Smart Campus từ nền tảng giám sát thụ động thành hệ thống vận hành chủ động. Đây là module phức tạp nhất và có giá trị nghiệp vụ cao nhất của đồ án.
+**Kết luận:** WF8 là module "orchestrator" kết nối toàn bộ hệ thống, biến WorkHub Portal từ nền tảng giám sát thụ động thành hệ thống vận hành chủ động. Đây là module phức tạp nhất và có giá trị nghiệp vụ cao nhất của đồ án.

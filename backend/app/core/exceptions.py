@@ -1,7 +1,4 @@
-"""Custom exceptions và Error Codes cho Smart Campus API.
 
-Tương đương @ControllerAdvice + ErrorCode enum trong Spring Boot.
-"""
 from enum import Enum
 from fastapi import HTTPException
 from starlette import status

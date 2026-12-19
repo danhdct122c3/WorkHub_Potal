@@ -1,4 +1,4 @@
-"""Generic API response wrapper cho Smart Campus API.
+"""Generic API response wrapper cho WorkHub Portal API.
 
 Tương đương ApiResponse<T> trong Spring Boot — bọc tất cả response
 thành một cấu trúc nhất quán: { success, code, message, data }.

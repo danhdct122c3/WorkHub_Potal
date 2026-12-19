@@ -1,6 +1,6 @@
-# Smart Campus Platform - System Overview & Architecture
+# WorkHub Portal - System Overview & Architecture
 
-Tài liệu này tổng hợp toàn bộ kiến trúc, các luồng nghiệp vụ (Workflows) hiện tại của hệ thống Smart Campus và đặc tả thiết kế cho Module Quản lý Task (chuẩn bị mở rộng).
+Tài liệu này tổng hợp toàn bộ kiến trúc, các luồng nghiệp vụ (Workflows) hiện tại của hệ thống WorkHub Portal và đặc tả thiết kế cho Module Quản lý Task (chuẩn bị mở rộng).
 
 ---
 
@@ -109,7 +109,7 @@ Dưới đây là cấu trúc Schema hiện tại cho 5 bảng DynamoDB cốt l�
 
 ## 4. Mở rộng Hệ thống: Thiết kế Module Quản lý Task (Workflow 8)
 
-Đây là bản đặc tả nghiệp vụ cho **Task Management**, giúp Smart Campus chuyển từ "Giám sát" sang "Vận hành tự động".
+Đây là bản đặc tả nghiệp vụ cho **Task Management**, giúp WorkHub Portal chuyển từ "Giám sát" sang "Vận hành tự động".
 
 ### 4.1. Phân loại Task (Task Types)
 1. **SECURITY_CHECK:** Task khẩn cấp sinh ra từ WF7 (ví dụ: yêu cầu bảo vệ đến cổng A kiểm tra người lạ).

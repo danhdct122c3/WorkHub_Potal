@@ -33,7 +33,7 @@ from .schemas import AIQueryRequest, AIQueryResponse
 # ── Athena schema context for Claude ──────────────────────────────────────────
 
 _SCHEMA_CONTEXT = """
-Bạn là SQL expert cho hệ thống Smart Campus. Hãy tạo câu SQL query cho Amazon Athena.
+Bạn là SQL expert cho hệ thống WorkHub Portal. Hãy tạo câu SQL query cho Amazon Athena.
 
 DATABASE SCHEMA:
 Table: attendance_records

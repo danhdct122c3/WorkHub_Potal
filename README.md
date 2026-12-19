@@ -1,6 +1,6 @@
-# 🎓 Nền tảng Smart Campus (Smart Campus Platform)
+# Hệ thống WorkHub Portal
 
-Chào mừng bạn đến với kho lưu trữ mã nguồn của **Smart Campus Platform**! Đây là một giải pháp phần mềm toàn diện (End-to-End) được thiết kế nhằm số hóa và hiện đại hóa quy trình quản lý văn phòng và điểm danh cho doanh nghiệp. 
+WorkHub Portal là một giải pháp phần mềm toàn diện (End-to-End) được thiết kế nhằm số hóa và hiện đại hóa quy trình quản lý văn phòng và điểm danh cho doanh nghiệp. 
 
 Hệ thống được xây dựng hoàn toàn trên đám mây với kiến trúc **100% Serverless trên AWS**, đảm bảo khả năng mở rộng linh hoạt, độ tin cậy cao và tối ưu chi phí vận hành đến mức tối đa.
 
@@ -8,7 +8,7 @@ Hệ thống được xây dựng hoàn toàn trên đám mây với kiến trú
 
 ## 🚀 Tổng quan dự án
 
-**Smart Campus** giải quyết triệt để các bài toán nhức nhối trong quản lý truyền thống như: gian lận điểm danh, dữ liệu nhân sự phân mảnh, chi phí duy trì máy chủ nội bộ (On-premises) đắt đỏ và thiếu hệ thống cảnh báo chủ động.
+**WorkHub Portal** giải quyết triệt để các bài toán nhức nhối trong quản lý truyền thống như: gian lận điểm danh, dữ liệu nhân sự phân mảnh, chi phí duy trì máy chủ nội bộ (On-premises) đắt đỏ và thiếu hệ thống cảnh báo chủ động.
 
 ### Mục tiêu cốt lõi
 - **Tự động hóa & Chính xác:** Ứng dụng công nghệ nhận diện khuôn mặt (AI) kết hợp với hàng rào IP (IP Whitelisting) để chống gian lận.

@@ -1,5 +1,5 @@
 # Báo cáo Tiến độ Phát triển Dự án (Development Log)
-**Dự án:** Smart Campus Platform (Serverless & Event-Driven)
+**Dự án:** WorkHub Portal (Serverless & Event-Driven)
 **Nền tảng AWS:** API Gateway, Lambda, DynamoDB, S3, Rekognition, EventBridge, SNS, Bedrock, Athena.
 
 Tài liệu này tổng hợp toàn bộ các công việc, kiến trúc và tính năng đã được xây dựng từ lúc khởi tạo dự án cho đến thời điểm hiện tại. Nó đóng vai trò là nhật ký phát triển và là minh chứng phục vụ cho Đồ án.
@@ -459,7 +459,7 @@ Trang Analytics mới nay có khả năng tự thay đổi hình thù và phạm
 
 **Kết quả:**
 - Hệ thống chặn 100% các cuộc tấn công Presentation Attack (PA) như đưa ảnh giấy, màn hình điện thoại vào camera.
-- Đảm bảo luồng điểm danh (Workflow 3) bảo mật tuyệt đối, là mảnh ghép cuối cùng hoàn thiện Đồ án Smart Campus trên AWS.
+- Đảm bảo luồng điểm danh (Workflow 3) bảo mật tuyệt đối, là mảnh ghép cuối cùng hoàn thiện Đồ án WorkHub Portal trên AWS.
 
 ---
 

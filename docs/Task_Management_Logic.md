@@ -1,6 +1,6 @@
 # Business Logic: Task Management (Sửa / Xóa)
 
-Tài liệu này mô tả chi tiết nghiệp vụ áp dụng cho hệ thống Quản lý công việc (Smart Campus - Tasks).
+Tài liệu này mô tả chi tiết nghiệp vụ áp dụng cho hệ thống Quản lý công việc (WorkHub Portal - Tasks).
 
 ## 1. Nghiệp vụ Sửa Công việc (Edit Task)
 
